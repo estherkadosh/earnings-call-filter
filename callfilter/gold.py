@@ -17,8 +17,12 @@ SAMPLE_SIZE = 2500
 SEED = 42
 LABELS = ROOT / "data" / "labels.csv"  # ids and votes only, no transcript text
 COST = ROOT / "data" / "labels_cost.json"
-JUDGES = [("gpt-4o-mini", 0.0), ("gpt-4o-mini", 0.3), ("gpt-4o", 0.0)]  # third only on disagreement
-PRICES = {"gpt-4o-mini": (0.15, 0.60), "gpt-4o": (2.50, 10.00)}  # USD per million tokens, in and out
+SAVED_JUDGES = [("gpt-4o-mini", 0.0), ("gpt-4o-mini", 0.3), ("gpt-4o", 0.0)]  # made data/labels.csv
+JUDGE_MODEL = os.getenv("JUDGE_MODEL", "gpt-6-luna")  # judges 1 and 2; gpt-4o-mini is switched off on 14 Jan 2027
+TIE_MODEL = os.getenv("TIE_MODEL", "gpt-6.2-sol")  # judge 3, only on disagreement
+JUDGES = [(JUDGE_MODEL, 0.0), (JUDGE_MODEL, 0.3), (TIE_MODEL, 0.0)]
+PRICES = {"gpt-4o-mini": (0.15, 0.60), "gpt-4o": (2.50, 10.00),  # USD per million tokens, in and out
+          "gpt-6-luna": (0.10, 0.50), "gpt-6.2-sol": (2.00, 10.00)}
 
 # the rubric is quoted from the notebook, line for line
 RUBRIC = """you are a financial nlp expert labeling sentences from earnings call transcripts.
@@ -36,9 +40,21 @@ def sample(sentences: pd.DataFrame, size: int = SAMPLE_SIZE, seed: int = SEED) -
 
 
 # 3- one judge call
+def options(model: str, temperature: float) -> dict:
+    """gpt-6 models take only their default temperature and spend tokens on reasoning: give them room."""
+    if model.startswith("gpt-6"):
+        least = "none" if ("luna" in model or "terra" in model) else "low"
+        return {"max_completion_tokens": 300, "reasoning_effort": least}
+    return {"temperature": temperature, "max_tokens": 5}
+
+
 class Committee:
     def __init__(self):
         import openai
+
+        missing = {m for m, _ in JUDGES} - set(PRICES)
+        if missing:
+            raise ValueError(f"add a price to PRICES for {sorted(missing)}")
 
         self.client = openai.OpenAI(api_key=os.environ["OPENAI_API_KEY"].strip())
         self.tokens = {m: [0, 0] for m, _ in JUDGES}
@@ -47,7 +63,7 @@ class Committee:
         for attempt in range(4):
             try:
                 r = self.client.chat.completions.create(
-                    model=model, temperature=temperature, max_tokens=5,
+                    model=model, **options(model, temperature),
                     messages=[{"role": "system", "content": RUBRIC}, {"role": "user", "content": sentence}],
                 )
                 self.tokens[model][0] += r.usage.prompt_tokens
