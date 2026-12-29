@@ -1,0 +1,30 @@
+[project]
+name = "earnings-call-filter"
+version = "0.1.0"
+description = "Which sentences of an earnings call can a reader skip? A boilerplate filter with a recall floor, rebuilt on public transcripts."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Esther Kadosh" }]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "pandas>=2.1", "scikit-learn>=1.4", "nltk>=3.8", "onnxruntime>=1.17", "tokenizers>=0.15", "openai>=1.30"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["callfilter"]
+
+[tool.ruff]
+line-length = 150
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
