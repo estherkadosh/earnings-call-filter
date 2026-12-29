@@ -52,15 +52,50 @@ The full run takes a few minutes on a laptop CPU. The labels in `data/labels.csv
 
 ## Results
 
-Filled in from `results/results.json` after the full run.
+From `results/results.json` (full run on CI, 2026-12-29). 171 calls, 63,478 sentences, 2,500 gold labels, of which
+280 (11.2%) are boilerplate. Test set: 500 sentences, 56 of them boilerplate.
+
+**1. The notebook's ranking holds.** Same features, threshold 0.5:
+
+| Model | Macro-F1 | Real kept | Boilerplate caught | Notebook, course data |
+|---|---:|---:|---:|---:|
+| Linear SVM (calibrated) | 0.922 | 98.9% | 82.1% | 0.920 |
+| Logistic regression | 0.916 | 96.9% | 92.9% | 0.884 |
+| Random forest | 0.861 | 99.8% | 60.7% | 0.848 |
+| Gradient boosting | 0.856 | 99.6% | 60.7% | 0.876 |
+| Naive Bayes | 0.830 | 99.8% | 53.6% | 0.862 |
+
+**2. The final filter.** Scaled features plus speaker turn, calibrated linear SVM, threshold 0.51 chosen on
+validation under the 96% floor. On test: 98.9% of real sentences kept (439 of 444), 82.1% of boilerplate caught
+(46 of 56), macro-F1 0.922, bootstrap 95% interval 0.878 to 0.957 (2,000 resamples). It skips 10.2% of the text.
+
+**3. What carries the result** (each set tuned the same way):
+
+| Features | Boilerplate caught | Macro-F1 |
+|---|---:|---:|
+| Regex flags (25) | 41.1% | 0.769 |
+| Regex + speaker turn (31) | 57.1% | 0.851 |
+| MiniLM embeddings (384) | 76.8% | 0.913 |
+| Regex + MiniLM, the notebook's set (409) | 75.0% | 0.906 |
+| Regex + MiniLM + speaker turn (415) | 82.1% | 0.922 |
+
+The embeddings do most of the work; the regex flags add nothing on top of them. Speaker turn adds four of the 56
+test sentences. The notebook's set scores 0.906, inside the final model's interval, so that gain is a lead, not a
+proof.
+
+**4. A company the model never saw.** Trained on nine companies, tested on the tenth: real content kept between
+95.6% (CSCO, the only one under the floor) and 100%; boilerplate caught between 56.0% (INTC) and 87.5% (CSCO).
+
+**5. How much of a call is boilerplate.** Over all 63,478 sentences: 10.7% per call on average (6.5% to 17.1%),
+21.2% of the prepared remarks against 8.0% of the questions and answers. 98.7% of the operator's sentences.
 
 ## Limits
 
-- Ten technology companies, 2016 to 2020. Calls from banks or retailers may use other stock phrases.
+- Ten large technology companies, 2016 to 2020. Calls from banks or retailers may use other stock phrases.
 - The gold labels come from language models with one rubric, not from people. The two small judges agreed on
   99.9% of the sentences, so the committee rarely needed its tie-breaker; that is agreement, not proof of truth.
-- 500 test sentences hold about 56 boilerplate sentences, so recall on boilerplate moves by several points with a
-  handful of sentences.
+- The 500 test sentences hold 56 boilerplate sentences: one sentence moves boilerplate recall by 1.8 points.
+- In the gold set every operator sentence is boilerplate, so the speaker features have an easy part of the job.
 
 ## Licence
 

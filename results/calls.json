@@ -1,0 +1,1370 @@
+[
+ {
+  "ticker": "AAPL",
+  "date": "2016-04-26",
+  "n": 362,
+  "share": 0.0967,
+  "prepared": 0.104,
+  "qa": 0.0899
+ },
+ {
+  "ticker": "AAPL",
+  "date": "2018-11-01",
+  "n": 342,
+  "share": 0.0906,
+  "prepared": 0.0941,
+  "qa": 0.0872
+ },
+ {
+  "ticker": "AMD",
+  "date": "2016-01-19",
+  "n": 354,
+  "share": 0.0763,
+  "prepared": 0.2178,
+  "qa": 0.0198
+ },
+ {
+  "ticker": "AMD",
+  "date": "2016-04-21",
+  "n": 358,
+  "share": 0.0838,
+  "prepared": 0.2111,
+  "qa": 0.041
+ },
+ {
+  "ticker": "AMD",
+  "date": "2016-07-21",
+  "n": 327,
+  "share": 0.1193,
+  "prepared": 0.2381,
+  "qa": 0.0782
+ },
+ {
+  "ticker": "AMD",
+  "date": "2016-10-20",
+  "n": 278,
+  "share": 0.1439,
+  "prepared": 0.1852,
+  "qa": 0.1176
+ },
+ {
+  "ticker": "AMD",
+  "date": "2017-01-31",
+  "n": 309,
+  "share": 0.11,
+  "prepared": 0.2079,
+  "qa": 0.0625
+ },
+ {
+  "ticker": "AMD",
+  "date": "2017-05-01",
+  "n": 334,
+  "share": 0.1437,
+  "prepared": 0.2727,
+  "qa": 0.0976
+ },
+ {
+  "ticker": "AMD",
+  "date": "2017-07-25",
+  "n": 360,
+  "share": 0.1167,
+  "prepared": 0.1959,
+  "qa": 0.0875
+ },
+ {
+  "ticker": "AMD",
+  "date": "2017-10-24",
+  "n": 341,
+  "share": 0.1232,
+  "prepared": 0.2043,
+  "qa": 0.0927
+ },
+ {
+  "ticker": "AMD",
+  "date": "2018-01-30",
+  "n": 370,
+  "share": 0.1108,
+  "prepared": 0.1681,
+  "qa": 0.0856
+ },
+ {
+  "ticker": "AMD",
+  "date": "2018-04-25",
+  "n": 381,
+  "share": 0.1155,
+  "prepared": 0.181,
+  "qa": 0.0868
+ },
+ {
+  "ticker": "AMD",
+  "date": "2018-07-25",
+  "n": 376,
+  "share": 0.1197,
+  "prepared": 0.1802,
+  "qa": 0.0943
+ },
+ {
+  "ticker": "AMD",
+  "date": "2018-10-24",
+  "n": 354,
+  "share": 0.1243,
+  "prepared": 0.1818,
+  "qa": 0.102
+ },
+ {
+  "ticker": "AMD",
+  "date": "2019-01-29",
+  "n": 387,
+  "share": 0.1163,
+  "prepared": 0.146,
+  "qa": 0.1
+ },
+ {
+  "ticker": "AMD",
+  "date": "2019-04-30",
+  "n": 314,
+  "share": 0.1338,
+  "prepared": 0.1881,
+  "qa": 0.108
+ },
+ {
+  "ticker": "AMD",
+  "date": "2019-07-30",
+  "n": 364,
+  "share": 0.1319,
+  "prepared": 0.198,
+  "qa": 0.1065
+ },
+ {
+  "ticker": "AMD",
+  "date": "2019-10-29",
+  "n": 362,
+  "share": 0.1215,
+  "prepared": 0.2211,
+  "qa": 0.0861
+ },
+ {
+  "ticker": "AMD",
+  "date": "2020-01-28",
+  "n": 388,
+  "share": 0.1211,
+  "prepared": 0.1759,
+  "qa": 0.1
+ },
+ {
+  "ticker": "AMD",
+  "date": "2020-04-28",
+  "n": 404,
+  "share": 0.1238,
+  "prepared": 0.2233,
+  "qa": 0.0897
+ },
+ {
+  "ticker": "AMD",
+  "date": "2020-07-28",
+  "n": 388,
+  "share": 0.0979,
+  "prepared": 0.1939,
+  "qa": 0.0655
+ },
+ {
+  "ticker": "AMZN",
+  "date": "2016-01-28",
+  "n": 365,
+  "share": 0.1068,
+  "prepared": 0.1687,
+  "qa": 0.0887
+ },
+ {
+  "ticker": "AMZN",
+  "date": "2016-04-28",
+  "n": 382,
+  "share": 0.1073,
+  "prepared": 0.25,
+  "qa": 0.0764
+ },
+ {
+  "ticker": "AMZN",
+  "date": "2016-07-28",
+  "n": 282,
+  "share": 0.1489,
+  "prepared": 0.3478,
+  "qa": 0.1102
+ },
+ {
+  "ticker": "AMZN",
+  "date": "2016-10-27",
+  "n": 240,
+  "share": 0.1292,
+  "prepared": 0.75,
+  "qa": 0.0848
+ },
+ {
+  "ticker": "AMZN",
+  "date": "2017-02-02",
+  "n": 249,
+  "share": 0.1205,
+  "prepared": 0.7273,
+  "qa": 0.0617
+ },
+ {
+  "ticker": "AMZN",
+  "date": "2017-04-27",
+  "n": 255,
+  "share": 0.1412,
+  "prepared": 0.625,
+  "qa": 0.0909
+ },
+ {
+  "ticker": "AMZN",
+  "date": "2017-07-27",
+  "n": 185,
+  "share": 0.1514,
+  "prepared": 0.75,
+  "qa": 0.0947
+ },
+ {
+  "ticker": "AMZN",
+  "date": "2017-10-26",
+  "n": 216,
+  "share": 0.125,
+  "prepared": 0.75,
+  "qa": 0.075
+ },
+ {
+  "ticker": "AMZN",
+  "date": "2018-02-01",
+  "n": 233,
+  "share": 0.1245,
+  "prepared": 0.65,
+  "qa": 0.0751
+ },
+ {
+  "ticker": "AMZN",
+  "date": "2018-04-26",
+  "n": 220,
+  "share": 0.1273,
+  "prepared": 0.75,
+  "qa": 0.0784
+ },
+ {
+  "ticker": "AMZN",
+  "date": "2018-07-26",
+  "n": 237,
+  "share": 0.1139,
+  "prepared": 0.75,
+  "qa": 0.0679
+ },
+ {
+  "ticker": "AMZN",
+  "date": "2018-10-25",
+  "n": 232,
+  "share": 0.1293,
+  "prepared": 0.75,
+  "qa": 0.0833
+ },
+ {
+  "ticker": "AMZN",
+  "date": "2019-01-31",
+  "n": 220,
+  "share": 0.1273,
+  "prepared": 0.75,
+  "qa": 0.0784
+ },
+ {
+  "ticker": "AMZN",
+  "date": "2019-04-25",
+  "n": 253,
+  "share": 0.1265,
+  "prepared": 0.8125,
+  "qa": 0.0802
+ },
+ {
+  "ticker": "AMZN",
+  "date": "2019-07-25",
+  "n": 229,
+  "share": 0.1266,
+  "prepared": 0.8125,
+  "qa": 0.0751
+ },
+ {
+  "ticker": "AMZN",
+  "date": "2019-10-24",
+  "n": 200,
+  "share": 0.15,
+  "prepared": 0.8125,
+  "qa": 0.0924
+ },
+ {
+  "ticker": "AMZN",
+  "date": "2020-01-30",
+  "n": 230,
+  "share": 0.1304,
+  "prepared": 0.8125,
+  "qa": 0.0794
+ },
+ {
+  "ticker": "AMZN",
+  "date": "2020-04-30",
+  "n": 256,
+  "share": 0.1016,
+  "prepared": 0.26,
+  "qa": 0.0631
+ },
+ {
+  "ticker": "AMZN",
+  "date": "2020-07-30",
+  "n": 274,
+  "share": 0.0985,
+  "prepared": 0.2029,
+  "qa": 0.0634
+ },
+ {
+  "ticker": "ASML",
+  "date": "2016-01-20",
+  "n": 401,
+  "share": 0.1222,
+  "prepared": 0.2976,
+  "qa": 0.0757
+ },
+ {
+  "ticker": "ASML",
+  "date": "2016-04-20",
+  "n": 360,
+  "share": 0.1056,
+  "prepared": 0.2404,
+  "qa": 0.0508
+ },
+ {
+  "ticker": "ASML",
+  "date": "2016-07-20",
+  "n": 340,
+  "share": 0.1118,
+  "prepared": 0.2584,
+  "qa": 0.0598
+ },
+ {
+  "ticker": "ASML",
+  "date": "2016-10-19",
+  "n": 349,
+  "share": 0.086,
+  "prepared": 0.2093,
+  "qa": 0.0456
+ },
+ {
+  "ticker": "ASML",
+  "date": "2017-01-18",
+  "n": 330,
+  "share": 0.1091,
+  "prepared": 0.2451,
+  "qa": 0.0482
+ },
+ {
+  "ticker": "ASML",
+  "date": "2017-04-19",
+  "n": 406,
+  "share": 0.1034,
+  "prepared": 0.202,
+  "qa": 0.0717
+ },
+ {
+  "ticker": "ASML",
+  "date": "2017-07-19",
+  "n": 396,
+  "share": 0.1111,
+  "prepared": 0.1942,
+  "qa": 0.0819
+ },
+ {
+  "ticker": "ASML",
+  "date": "2017-10-18",
+  "n": 416,
+  "share": 0.1082,
+  "prepared": 0.2198,
+  "qa": 0.0769
+ },
+ {
+  "ticker": "ASML",
+  "date": "2018-01-17",
+  "n": 397,
+  "share": 0.1134,
+  "prepared": 0.1944,
+  "qa": 0.083
+ },
+ {
+  "ticker": "ASML",
+  "date": "2018-04-18",
+  "n": 446,
+  "share": 0.1009,
+  "prepared": 0.184,
+  "qa": 0.0685
+ },
+ {
+  "ticker": "ASML",
+  "date": "2018-07-18",
+  "n": 384,
+  "share": 0.125,
+  "prepared": 0.2444,
+  "qa": 0.0884
+ },
+ {
+  "ticker": "ASML",
+  "date": "2018-10-17",
+  "n": 440,
+  "share": 0.1091,
+  "prepared": 0.2222,
+  "qa": 0.0762
+ },
+ {
+  "ticker": "ASML",
+  "date": "2019-01-23",
+  "n": 393,
+  "share": 0.117,
+  "prepared": 0.2018,
+  "qa": 0.0824
+ },
+ {
+  "ticker": "ASML",
+  "date": "2019-04-17",
+  "n": 409,
+  "share": 0.1247,
+  "prepared": 0.2727,
+  "qa": 0.0841
+ },
+ {
+  "ticker": "ASML",
+  "date": "2019-07-17",
+  "n": 396,
+  "share": 0.1338,
+  "prepared": 0.2584,
+  "qa": 0.0977
+ },
+ {
+  "ticker": "ASML",
+  "date": "2019-10-16",
+  "n": 401,
+  "share": 0.1072,
+  "prepared": 0.2111,
+  "qa": 0.0772
+ },
+ {
+  "ticker": "ASML",
+  "date": "2020-01-22",
+  "n": 401,
+  "share": 0.0923,
+  "prepared": 0.2326,
+  "qa": 0.054
+ },
+ {
+  "ticker": "ASML",
+  "date": "2020-04-15",
+  "n": 377,
+  "share": 0.1167,
+  "prepared": 0.1818,
+  "qa": 0.0816
+ },
+ {
+  "ticker": "ASML",
+  "date": "2020-07-15",
+  "n": 358,
+  "share": 0.1173,
+  "prepared": 0.1949,
+  "qa": 0.0792
+ },
+ {
+  "ticker": "CSCO",
+  "date": "2016-02-10",
+  "n": 363,
+  "share": 0.1129,
+  "prepared": 0.2087,
+  "qa": 0.0685
+ },
+ {
+  "ticker": "CSCO",
+  "date": "2016-05-18",
+  "n": 370,
+  "share": 0.1027,
+  "prepared": 0.2264,
+  "qa": 0.053
+ },
+ {
+  "ticker": "CSCO",
+  "date": "2016-08-17",
+  "n": 340,
+  "share": 0.1706,
+  "prepared": 0.1818,
+  "qa": 0.1635
+ },
+ {
+  "ticker": "CSCO",
+  "date": "2016-11-16",
+  "n": 310,
+  "share": 0.1516,
+  "prepared": 0.2315,
+  "qa": 0.1089
+ },
+ {
+  "ticker": "CSCO",
+  "date": "2017-02-15",
+  "n": 336,
+  "share": 0.1577,
+  "prepared": 0.184,
+  "qa": 0.1422
+ },
+ {
+  "ticker": "CSCO",
+  "date": "2017-05-17",
+  "n": 369,
+  "share": 0.1355,
+  "prepared": 0.1833,
+  "qa": 0.1124
+ },
+ {
+  "ticker": "CSCO",
+  "date": "2017-08-16",
+  "n": 404,
+  "share": 0.1188,
+  "prepared": 0.162,
+  "qa": 0.0954
+ },
+ {
+  "ticker": "CSCO",
+  "date": "2017-11-15",
+  "n": 314,
+  "share": 0.1401,
+  "prepared": 0.1897,
+  "qa": 0.1111
+ },
+ {
+  "ticker": "CSCO",
+  "date": "2018-02-14",
+  "n": 363,
+  "share": 0.1267,
+  "prepared": 0.1681,
+  "qa": 0.1066
+ },
+ {
+  "ticker": "CSCO",
+  "date": "2018-05-16",
+  "n": 362,
+  "share": 0.1133,
+  "prepared": 0.181,
+  "qa": 0.0813
+ },
+ {
+  "ticker": "CSCO",
+  "date": "2018-08-15",
+  "n": 386,
+  "share": 0.1218,
+  "prepared": 0.1628,
+  "qa": 0.1012
+ },
+ {
+  "ticker": "CSCO",
+  "date": "2018-11-14",
+  "n": 417,
+  "share": 0.0911,
+  "prepared": 0.1908,
+  "qa": 0.0455
+ },
+ {
+  "ticker": "CSCO",
+  "date": "2019-02-13",
+  "n": 341,
+  "share": 0.1056,
+  "prepared": 0.2035,
+  "qa": 0.057
+ },
+ {
+  "ticker": "CSCO",
+  "date": "2019-05-15",
+  "n": 386,
+  "share": 0.1088,
+  "prepared": 0.2,
+  "qa": 0.0725
+ },
+ {
+  "ticker": "CSCO",
+  "date": "2019-08-14",
+  "n": 352,
+  "share": 0.0994,
+  "prepared": 0.1949,
+  "qa": 0.0513
+ },
+ {
+  "ticker": "CSCO",
+  "date": "2019-11-13",
+  "n": 299,
+  "share": 0.1104,
+  "prepared": 0.1964,
+  "qa": 0.0588
+ },
+ {
+  "ticker": "CSCO",
+  "date": "2020-02-12",
+  "n": 339,
+  "share": 0.1091,
+  "prepared": 0.1905,
+  "qa": 0.0726
+ },
+ {
+  "ticker": "CSCO",
+  "date": "2020-05-13",
+  "n": 386,
+  "share": 0.1036,
+  "prepared": 0.1571,
+  "qa": 0.0732
+ },
+ {
+  "ticker": "CSCO",
+  "date": "2020-08-12",
+  "n": 369,
+  "share": 0.1409,
+  "prepared": 0.1576,
+  "qa": 0.1275
+ },
+ {
+  "ticker": "GOOGL",
+  "date": "2016-02-01",
+  "n": 406,
+  "share": 0.1158,
+  "prepared": 0.1256,
+  "qa": 0.1038
+ },
+ {
+  "ticker": "GOOGL",
+  "date": "2016-04-21",
+  "n": 424,
+  "share": 0.1179,
+  "prepared": 0.1276,
+  "qa": 0.1096
+ },
+ {
+  "ticker": "GOOGL",
+  "date": "2016-07-28",
+  "n": 423,
+  "share": 0.0851,
+  "prepared": 0.1116,
+  "qa": 0.0553
+ },
+ {
+  "ticker": "GOOGL",
+  "date": "2016-10-27",
+  "n": 367,
+  "share": 0.109,
+  "prepared": 0.1456,
+  "qa": 0.0621
+ },
+ {
+  "ticker": "GOOGL",
+  "date": "2017-01-26",
+  "n": 419,
+  "share": 0.0883,
+  "prepared": 0.12,
+  "qa": 0.0515
+ },
+ {
+  "ticker": "GOOGL",
+  "date": "2017-04-27",
+  "n": 461,
+  "share": 0.0868,
+  "prepared": 0.095,
+  "qa": 0.0805
+ },
+ {
+  "ticker": "GOOGL",
+  "date": "2017-07-24",
+  "n": 381,
+  "share": 0.1102,
+  "prepared": 0.1141,
+  "qa": 0.1066
+ },
+ {
+  "ticker": "GOOGL",
+  "date": "2017-10-26",
+  "n": 425,
+  "share": 0.0894,
+  "prepared": 0.1033,
+  "qa": 0.0788
+ },
+ {
+  "ticker": "GOOGL",
+  "date": "2018-02-01",
+  "n": 428,
+  "share": 0.0935,
+  "prepared": 0.0876,
+  "qa": 0.0983
+ },
+ {
+  "ticker": "GOOGL",
+  "date": "2018-04-23",
+  "n": 416,
+  "share": 0.0913,
+  "prepared": 0.0899,
+  "qa": 0.0925
+ },
+ {
+  "ticker": "GOOGL",
+  "date": "2018-07-23",
+  "n": 439,
+  "share": 0.0888,
+  "prepared": 0.1016,
+  "qa": 0.0794
+ },
+ {
+  "ticker": "GOOGL",
+  "date": "2018-10-25",
+  "n": 439,
+  "share": 0.0843,
+  "prepared": 0.1033,
+  "qa": 0.0706
+ },
+ {
+  "ticker": "GOOGL",
+  "date": "2019-02-04",
+  "n": 411,
+  "share": 0.0949,
+  "prepared": 0.1022,
+  "qa": 0.0889
+ },
+ {
+  "ticker": "GOOGL",
+  "date": "2019-04-29",
+  "n": 371,
+  "share": 0.1024,
+  "prepared": 0.1059,
+  "qa": 0.0995
+ },
+ {
+  "ticker": "GOOGL",
+  "date": "2019-07-25",
+  "n": 414,
+  "share": 0.0918,
+  "prepared": 0.0884,
+  "qa": 0.0944
+ },
+ {
+  "ticker": "GOOGL",
+  "date": "2019-10-28",
+  "n": 377,
+  "share": 0.0902,
+  "prepared": 0.0788,
+  "qa": 0.0991
+ },
+ {
+  "ticker": "GOOGL",
+  "date": "2020-02-03",
+  "n": 379,
+  "share": 0.1135,
+  "prepared": 0.1092,
+  "qa": 0.1171
+ },
+ {
+  "ticker": "GOOGL",
+  "date": "2020-04-28",
+  "n": 457,
+  "share": 0.0897,
+  "prepared": 0.0728,
+  "qa": 0.1036
+ },
+ {
+  "ticker": "GOOGL",
+  "date": "2020-07-30",
+  "n": 375,
+  "share": 0.0987,
+  "prepared": 0.1117,
+  "qa": 0.0867
+ },
+ {
+  "ticker": "INTC",
+  "date": "2016-01-14",
+  "n": 358,
+  "share": 0.1061,
+  "prepared": 0.1959,
+  "qa": 0.0728
+ },
+ {
+  "ticker": "INTC",
+  "date": "2016-04-19",
+  "n": 398,
+  "share": 0.0729,
+  "prepared": 0.1827,
+  "qa": 0.034
+ },
+ {
+  "ticker": "INTC",
+  "date": "2016-07-20",
+  "n": 398,
+  "share": 0.0653,
+  "prepared": 0.1584,
+  "qa": 0.0337
+ },
+ {
+  "ticker": "INTC",
+  "date": "2016-10-18",
+  "n": 440,
+  "share": 0.1227,
+  "prepared": 0.2294,
+  "qa": 0.0876
+ },
+ {
+  "ticker": "INTC",
+  "date": "2017-01-26",
+  "n": 433,
+  "share": 0.0831,
+  "prepared": 0.152,
+  "qa": 0.0552
+ },
+ {
+  "ticker": "INTC",
+  "date": "2017-04-27",
+  "n": 327,
+  "share": 0.0917,
+  "prepared": 0.1167,
+  "qa": 0.0773
+ },
+ {
+  "ticker": "INTC",
+  "date": "2017-07-27",
+  "n": 394,
+  "share": 0.0812,
+  "prepared": 0.1006,
+  "qa": 0.0681
+ },
+ {
+  "ticker": "INTC",
+  "date": "2017-10-26",
+  "n": 413,
+  "share": 0.0775,
+  "prepared": 0.0983,
+  "qa": 0.0625
+ },
+ {
+  "ticker": "INTC",
+  "date": "2018-01-25",
+  "n": 378,
+  "share": 0.0899,
+  "prepared": 0.1067,
+  "qa": 0.075
+ },
+ {
+  "ticker": "INTC",
+  "date": "2018-04-26",
+  "n": 396,
+  "share": 0.0783,
+  "prepared": 0.1139,
+  "qa": 0.0546
+ },
+ {
+  "ticker": "INTC",
+  "date": "2018-07-26",
+  "n": 340,
+  "share": 0.1029,
+  "prepared": 0.1096,
+  "qa": 0.0979
+ },
+ {
+  "ticker": "INTC",
+  "date": "2018-10-25",
+  "n": 341,
+  "share": 0.0909,
+  "prepared": 0.1,
+  "qa": 0.0829
+ },
+ {
+  "ticker": "INTC",
+  "date": "2019-01-24",
+  "n": 360,
+  "share": 0.0944,
+  "prepared": 0.1065,
+  "qa": 0.0838
+ },
+ {
+  "ticker": "INTC",
+  "date": "2019-04-25",
+  "n": 323,
+  "share": 0.1207,
+  "prepared": 0.1409,
+  "qa": 0.1034
+ },
+ {
+  "ticker": "INTC",
+  "date": "2019-07-25",
+  "n": 354,
+  "share": 0.1017,
+  "prepared": 0.1027,
+  "qa": 0.1006
+ },
+ {
+  "ticker": "INTC",
+  "date": "2019-10-24",
+  "n": 341,
+  "share": 0.1056,
+  "prepared": 0.1141,
+  "qa": 0.099
+ },
+ {
+  "ticker": "INTC",
+  "date": "2020-01-23",
+  "n": 368,
+  "share": 0.0951,
+  "prepared": 0.0958,
+  "qa": 0.0945
+ },
+ {
+  "ticker": "INTC",
+  "date": "2020-04-23",
+  "n": 372,
+  "share": 0.1156,
+  "prepared": 0.1488,
+  "qa": 0.0882
+ },
+ {
+  "ticker": "INTC",
+  "date": "2020-07-23",
+  "n": 334,
+  "share": 0.1108,
+  "prepared": 0.135,
+  "qa": 0.0877
+ },
+ {
+  "ticker": "MSFT",
+  "date": "2016-01-28",
+  "n": 456,
+  "share": 0.1053,
+  "prepared": 0.113,
+  "qa": 0.0973
+ },
+ {
+  "ticker": "MSFT",
+  "date": "2016-04-21",
+  "n": 428,
+  "share": 0.0841,
+  "prepared": 0.1017,
+  "qa": 0.0625
+ },
+ {
+  "ticker": "MSFT",
+  "date": "2016-07-19",
+  "n": 425,
+  "share": 0.1129,
+  "prepared": 0.105,
+  "qa": 0.123
+ },
+ {
+  "ticker": "MSFT",
+  "date": "2016-10-20",
+  "n": 372,
+  "share": 0.0887,
+  "prepared": 0.1106,
+  "qa": 0.0581
+ },
+ {
+  "ticker": "MSFT",
+  "date": "2017-01-26",
+  "n": 437,
+  "share": 0.0847,
+  "prepared": 0.1081,
+  "qa": 0.0605
+ },
+ {
+  "ticker": "MSFT",
+  "date": "2017-04-27",
+  "n": 444,
+  "share": 0.0991,
+  "prepared": 0.1274,
+  "qa": 0.0733
+ },
+ {
+  "ticker": "MSFT",
+  "date": "2017-07-20",
+  "n": 399,
+  "share": 0.1078,
+  "prepared": 0.1157,
+  "qa": 0.0984
+ },
+ {
+  "ticker": "MSFT",
+  "date": "2017-10-26",
+  "n": 392,
+  "share": 0.0944,
+  "prepared": 0.1041,
+  "qa": 0.0819
+ },
+ {
+  "ticker": "MSFT",
+  "date": "2018-01-31",
+  "n": 399,
+  "share": 0.1003,
+  "prepared": 0.1256,
+  "qa": 0.0729
+ },
+ {
+  "ticker": "MSFT",
+  "date": "2018-04-26",
+  "n": 426,
+  "share": 0.0892,
+  "prepared": 0.1084,
+  "qa": 0.0717
+ },
+ {
+  "ticker": "MSFT",
+  "date": "2018-07-19",
+  "n": 349,
+  "share": 0.1203,
+  "prepared": 0.1271,
+  "qa": 0.1131
+ },
+ {
+  "ticker": "MSFT",
+  "date": "2018-10-24",
+  "n": 343,
+  "share": 0.105,
+  "prepared": 0.099,
+  "qa": 0.1135
+ },
+ {
+  "ticker": "MSFT",
+  "date": "2019-01-30",
+  "n": 360,
+  "share": 0.1028,
+  "prepared": 0.1129,
+  "qa": 0.092
+ },
+ {
+  "ticker": "MSFT",
+  "date": "2019-04-24",
+  "n": 363,
+  "share": 0.1047,
+  "prepared": 0.1257,
+  "qa": 0.0833
+ },
+ {
+  "ticker": "MSFT",
+  "date": "2019-07-18",
+  "n": 371,
+  "share": 0.0943,
+  "prepared": 0.1144,
+  "qa": 0.0706
+ },
+ {
+  "ticker": "MSFT",
+  "date": "2019-10-23",
+  "n": 318,
+  "share": 0.0975,
+  "prepared": 0.1148,
+  "qa": 0.0741
+ },
+ {
+  "ticker": "MSFT",
+  "date": "2020-01-29",
+  "n": 345,
+  "share": 0.1159,
+  "prepared": 0.1168,
+  "qa": 0.1149
+ },
+ {
+  "ticker": "MSFT",
+  "date": "2020-04-29",
+  "n": 391,
+  "share": 0.0946,
+  "prepared": 0.0938,
+  "qa": 0.0958
+ },
+ {
+  "ticker": "MSFT",
+  "date": "2020-07-22",
+  "n": 363,
+  "share": 0.1102,
+  "prepared": 0.1228,
+  "qa": 0.0889
+ },
+ {
+  "ticker": "MU",
+  "date": "2016-03-30",
+  "n": 384,
+  "share": 0.1458,
+  "prepared": 0.1915,
+  "qa": 0.1193
+ },
+ {
+  "ticker": "MU",
+  "date": "2016-06-30",
+  "n": 366,
+  "share": 0.1066,
+  "prepared": 0.1194,
+  "qa": 0.0991
+ },
+ {
+  "ticker": "MU",
+  "date": "2016-10-04",
+  "n": 386,
+  "share": 0.1062,
+  "prepared": 0.1258,
+  "qa": 0.0936
+ },
+ {
+  "ticker": "MU",
+  "date": "2016-12-21",
+  "n": 377,
+  "share": 0.1194,
+  "prepared": 0.1353,
+  "qa": 0.1107
+ },
+ {
+  "ticker": "MU",
+  "date": "2017-03-23",
+  "n": 315,
+  "share": 0.1048,
+  "prepared": 0.1982,
+  "qa": 0.0539
+ },
+ {
+  "ticker": "MU",
+  "date": "2017-06-29",
+  "n": 385,
+  "share": 0.1065,
+  "prepared": 0.1656,
+  "qa": 0.0684
+ },
+ {
+  "ticker": "MU",
+  "date": "2017-09-26",
+  "n": 368,
+  "share": 0.1114,
+  "prepared": 0.1279,
+  "qa": 0.0969
+ },
+ {
+  "ticker": "MU",
+  "date": "2017-12-19",
+  "n": 363,
+  "share": 0.1102,
+  "prepared": 0.1631,
+  "qa": 0.0766
+ },
+ {
+  "ticker": "MU",
+  "date": "2018-03-22",
+  "n": 350,
+  "share": 0.1114,
+  "prepared": 0.1272,
+  "qa": 0.096
+ },
+ {
+  "ticker": "MU",
+  "date": "2018-09-20",
+  "n": 381,
+  "share": 0.105,
+  "prepared": 0.1548,
+  "qa": 0.0657
+ },
+ {
+  "ticker": "MU",
+  "date": "2018-12-18",
+  "n": 330,
+  "share": 0.1,
+  "prepared": 0.1227,
+  "qa": 0.0778
+ },
+ {
+  "ticker": "MU",
+  "date": "2019-03-20",
+  "n": 361,
+  "share": 0.0914,
+  "prepared": 0.1105,
+  "qa": 0.0741
+ },
+ {
+  "ticker": "MU",
+  "date": "2019-06-25",
+  "n": 387,
+  "share": 0.093,
+  "prepared": 0.1124,
+  "qa": 0.0766
+ },
+ {
+  "ticker": "MU",
+  "date": "2019-09-26",
+  "n": 382,
+  "share": 0.0916,
+  "prepared": 0.1068,
+  "qa": 0.0739
+ },
+ {
+  "ticker": "MU",
+  "date": "2019-12-18",
+  "n": 381,
+  "share": 0.0971,
+  "prepared": 0.1176,
+  "qa": 0.0773
+ },
+ {
+  "ticker": "MU",
+  "date": "2020-03-25",
+  "n": 396,
+  "share": 0.0934,
+  "prepared": 0.1133,
+  "qa": 0.0725
+ },
+ {
+  "ticker": "MU",
+  "date": "2020-06-29",
+  "n": 414,
+  "share": 0.0942,
+  "prepared": 0.117,
+  "qa": 0.0752
+ },
+ {
+  "ticker": "NVDA",
+  "date": "2016-02-17",
+  "n": 585,
+  "share": 0.0889,
+  "prepared": 0.177,
+  "qa": 0.0678
+ },
+ {
+  "ticker": "NVDA",
+  "date": "2016-05-12",
+  "n": 441,
+  "share": 0.093,
+  "prepared": 0.2143,
+  "qa": 0.0583
+ },
+ {
+  "ticker": "NVDA",
+  "date": "2016-08-11",
+  "n": 524,
+  "share": 0.0935,
+  "prepared": 0.2234,
+  "qa": 0.0651
+ },
+ {
+  "ticker": "NVDA",
+  "date": "2016-11-10",
+  "n": 404,
+  "share": 0.0693,
+  "prepared": 0.1935,
+  "qa": 0.0322
+ },
+ {
+  "ticker": "NVDA",
+  "date": "2017-02-09",
+  "n": 389,
+  "share": 0.1131,
+  "prepared": 0.21,
+  "qa": 0.0796
+ },
+ {
+  "ticker": "NVDA",
+  "date": "2017-05-09",
+  "n": 440,
+  "share": 0.0886,
+  "prepared": 0.2079,
+  "qa": 0.0531
+ },
+ {
+  "ticker": "NVDA",
+  "date": "2017-08-10",
+  "n": 439,
+  "share": 0.0957,
+  "prepared": 0.2165,
+  "qa": 0.0614
+ },
+ {
+  "ticker": "NVDA",
+  "date": "2017-11-09",
+  "n": 388,
+  "share": 0.0902,
+  "prepared": 0.1981,
+  "qa": 0.0496
+ },
+ {
+  "ticker": "NVDA",
+  "date": "2018-02-08",
+  "n": 413,
+  "share": 0.092,
+  "prepared": 0.1917,
+  "qa": 0.0512
+ },
+ {
+  "ticker": "NVDA",
+  "date": "2018-05-10",
+  "n": 450,
+  "share": 0.1067,
+  "prepared": 0.2051,
+  "qa": 0.0721
+ },
+ {
+  "ticker": "NVDA",
+  "date": "2018-08-16",
+  "n": 414,
+  "share": 0.1014,
+  "prepared": 0.1679,
+  "qa": 0.0707
+ },
+ {
+  "ticker": "NVDA",
+  "date": "2018-11-15",
+  "n": 411,
+  "share": 0.1046,
+  "prepared": 0.184,
+  "qa": 0.0699
+ },
+ {
+  "ticker": "NVDA",
+  "date": "2019-02-14",
+  "n": 466,
+  "share": 0.0815,
+  "prepared": 0.175,
+  "qa": 0.0491
+ },
+ {
+  "ticker": "NVDA",
+  "date": "2019-05-16",
+  "n": 418,
+  "share": 0.0909,
+  "prepared": 0.1927,
+  "qa": 0.055
+ },
+ {
+  "ticker": "NVDA",
+  "date": "2019-08-15",
+  "n": 391,
+  "share": 0.0921,
+  "prepared": 0.2019,
+  "qa": 0.0523
+ },
+ {
+  "ticker": "NVDA",
+  "date": "2019-11-14",
+  "n": 400,
+  "share": 0.1,
+  "prepared": 0.2056,
+  "qa": 0.0614
+ },
+ {
+  "ticker": "NVDA",
+  "date": "2020-02-13",
+  "n": 423,
+  "share": 0.0946,
+  "prepared": 0.1707,
+  "qa": 0.0633
+ },
+ {
+  "ticker": "NVDA",
+  "date": "2020-05-21",
+  "n": 677,
+  "share": 0.0783,
+  "prepared": 0.1579,
+  "qa": 0.0514
+ },
+ {
+  "ticker": "NVDA",
+  "date": "2020-08-19",
+  "n": 401,
+  "share": 0.0873,
+  "prepared": 0.1618,
+  "qa": 0.0491
+ }
+]

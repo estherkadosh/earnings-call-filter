@@ -1,0 +1,398 @@
+{
+ "data": {
+  "dataset": "jlh-ibm/earnings_call",
+  "revision": "0f4669f29e8cb784a3da60005a8d82f12dad102f",
+  "calls": 171,
+  "companies": 10,
+  "sentences": 63478,
+  "first": "2016-01-14",
+  "last": "2020-08-19"
+ },
+ "gold": {
+  "n": 2500,
+  "boilerplate": 280,
+  "agree_12": 0.9988,
+  "to_judge3": 3,
+  "split": {
+   "train": 1500,
+   "val": 500,
+   "test": 500
+  },
+  "by_role": {
+   "analyst": 0.0513,
+   "company": 0.0862,
+   "operator": 1.0
+  }
+ },
+ "leaderboard": [
+  {
+   "model": "linear_svm",
+   "macro_f1": 0.9215,
+   "sub_recall": 0.9887,
+   "bp_recall": 0.8214,
+   "bp_precision": 0.902
+  },
+  {
+   "model": "logistic_regression",
+   "macro_f1": 0.916,
+   "sub_recall": 0.9685,
+   "bp_recall": 0.9286,
+   "bp_precision": 0.7879
+  },
+  {
+   "model": "random_forest",
+   "macro_f1": 0.861,
+   "sub_recall": 0.9977,
+   "bp_recall": 0.6071,
+   "bp_precision": 0.9714
+  },
+  {
+   "model": "hist_gradient_boosting",
+   "macro_f1": 0.8563,
+   "sub_recall": 0.9955,
+   "bp_recall": 0.6071,
+   "bp_precision": 0.9444
+  },
+  {
+   "model": "naive_bayes",
+   "macro_f1": 0.83,
+   "sub_recall": 0.9977,
+   "bp_recall": 0.5357,
+   "bp_precision": 0.9677
+  }
+ ],
+ "notebook_model": {
+  "features": "regex+embeddings",
+  "thr": 0.58,
+  "val": {
+   "thr": 0.58,
+   "tp": 42,
+   "fn": 14,
+   "fp": 3,
+   "tn": 441,
+   "sub_recall": 0.9932,
+   "bp_recall": 0.75,
+   "bp_precision": 0.9333,
+   "macro_f1": 0.9064,
+   "skipped": 0.09
+  },
+  "test": {
+   "thr": 0.58,
+   "tp": 42,
+   "fn": 14,
+   "fp": 3,
+   "tn": 441,
+   "sub_recall": 0.9932,
+   "bp_recall": 0.75,
+   "bp_precision": 0.9333,
+   "macro_f1": 0.9064,
+   "skipped": 0.09
+  },
+  "test_default": {
+   "thr": 0.5,
+   "tp": 45,
+   "fn": 11,
+   "fp": 5,
+   "tn": 439,
+   "sub_recall": 0.9887,
+   "bp_recall": 0.8036,
+   "bp_precision": 0.9,
+   "macro_f1": 0.9156,
+   "skipped": 0.1
+  },
+  "errors": {
+   "missed_boilerplate": {
+    "n": 14,
+    "by_role": {
+     "company": 13,
+     "analyst": 1
+    }
+   },
+   "flagged_substantive": {
+    "n": 3,
+    "by_role": {
+     "analyst": 3
+    }
+   }
+  }
+ },
+ "final_model": {
+  "features": "regex+embeddings+turn",
+  "thr": 0.51,
+  "val": {
+   "thr": 0.51,
+   "tp": 46,
+   "fn": 10,
+   "fp": 6,
+   "tn": 438,
+   "sub_recall": 0.9865,
+   "bp_recall": 0.8214,
+   "bp_precision": 0.8846,
+   "macro_f1": 0.917,
+   "skipped": 0.104
+  },
+  "test": {
+   "thr": 0.51,
+   "tp": 46,
+   "fn": 10,
+   "fp": 5,
+   "tn": 439,
+   "sub_recall": 0.9887,
+   "bp_recall": 0.8214,
+   "bp_precision": 0.902,
+   "macro_f1": 0.9215,
+   "skipped": 0.102
+  },
+  "test_default": {
+   "thr": 0.5,
+   "tp": 47,
+   "fn": 9,
+   "fp": 5,
+   "tn": 439,
+   "sub_recall": 0.9887,
+   "bp_recall": 0.8393,
+   "bp_precision": 0.9038,
+   "macro_f1": 0.9273,
+   "skipped": 0.104
+  },
+  "errors": {
+   "missed_boilerplate": {
+    "n": 10,
+    "by_role": {
+     "company": 9,
+     "analyst": 1
+    }
+   },
+   "flagged_substantive": {
+    "n": 5,
+    "by_role": {
+     "analyst": 3,
+     "company": 2
+    }
+   }
+  },
+  "bootstrap": {
+   "macro_f1": [
+    0.8778,
+    0.9568
+   ],
+   "sub_recall": [
+    0.9776,
+    0.9978
+   ],
+   "n": 2000
+  }
+ },
+ "ablation": [
+  {
+   "features": "regex",
+   "n": 25,
+   "thr": 0.42,
+   "macro_f1": 0.769,
+   "sub_recall": 0.9977,
+   "bp_recall": 0.4107,
+   "bp_precision": 0.9583
+  },
+  {
+   "features": "regex+turn",
+   "n": 31,
+   "thr": 0.63,
+   "macro_f1": 0.8505,
+   "sub_recall": 1.0,
+   "bp_recall": 0.5714,
+   "bp_precision": 1.0
+  },
+  {
+   "features": "embeddings",
+   "n": 384,
+   "thr": 0.59,
+   "macro_f1": 0.9127,
+   "sub_recall": 0.9932,
+   "bp_recall": 0.7679,
+   "bp_precision": 0.9348
+  },
+  {
+   "features": "regex+embeddings",
+   "n": 409,
+   "thr": 0.58,
+   "macro_f1": 0.9064,
+   "sub_recall": 0.9932,
+   "bp_recall": 0.75,
+   "bp_precision": 0.9333
+  },
+  {
+   "features": "regex+embeddings+turn",
+   "n": 415,
+   "thr": 0.51,
+   "macro_f1": 0.9215,
+   "sub_recall": 0.9887,
+   "bp_recall": 0.8214,
+   "bp_precision": 0.902
+  }
+ ],
+ "loco": [
+  {
+   "company": "AAPL",
+   "n": 250,
+   "bp": 25,
+   "thr": 0.32,
+   "tp": 19,
+   "fn": 6,
+   "fp": 5,
+   "tn": 220,
+   "sub_recall": 0.9778,
+   "bp_recall": 0.76,
+   "bp_precision": 0.7917,
+   "macro_f1": 0.8756,
+   "skipped": 0.096
+  },
+  {
+   "company": "AMD",
+   "n": 250,
+   "bp": 35,
+   "thr": 0.51,
+   "tp": 29,
+   "fn": 6,
+   "fp": 2,
+   "tn": 213,
+   "sub_recall": 0.9907,
+   "bp_recall": 0.8286,
+   "bp_precision": 0.9355,
+   "macro_f1": 0.9302,
+   "skipped": 0.124
+  },
+  {
+   "company": "AMZN",
+   "n": 250,
+   "bp": 29,
+   "thr": 0.26,
+   "tp": 24,
+   "fn": 5,
+   "fp": 0,
+   "tn": 221,
+   "sub_recall": 1.0,
+   "bp_recall": 0.8276,
+   "bp_precision": 1.0,
+   "macro_f1": 0.9472,
+   "skipped": 0.096
+  },
+  {
+   "company": "ASML",
+   "n": 250,
+   "bp": 32,
+   "thr": 0.43,
+   "tp": 25,
+   "fn": 7,
+   "fp": 6,
+   "tn": 212,
+   "sub_recall": 0.9725,
+   "bp_recall": 0.7812,
+   "bp_precision": 0.8065,
+   "macro_f1": 0.882,
+   "skipped": 0.124
+  },
+  {
+   "company": "CSCO",
+   "n": 250,
+   "bp": 24,
+   "thr": 0.35,
+   "tp": 21,
+   "fn": 3,
+   "fp": 10,
+   "tn": 216,
+   "sub_recall": 0.9558,
+   "bp_recall": 0.875,
+   "bp_precision": 0.6774,
+   "macro_f1": 0.8672,
+   "skipped": 0.124
+  },
+  {
+   "company": "GOOGL",
+   "n": 250,
+   "bp": 34,
+   "thr": 0.38,
+   "tp": 24,
+   "fn": 10,
+   "fp": 4,
+   "tn": 212,
+   "sub_recall": 0.9815,
+   "bp_recall": 0.7059,
+   "bp_precision": 0.8571,
+   "macro_f1": 0.8711,
+   "skipped": 0.112
+  },
+  {
+   "company": "INTC",
+   "n": 250,
+   "bp": 25,
+   "thr": 0.63,
+   "tp": 14,
+   "fn": 11,
+   "fp": 0,
+   "tn": 225,
+   "sub_recall": 1.0,
+   "bp_recall": 0.56,
+   "bp_precision": 1.0,
+   "macro_f1": 0.847,
+   "skipped": 0.056
+  },
+  {
+   "company": "MSFT",
+   "n": 250,
+   "bp": 17,
+   "thr": 0.43,
+   "tp": 14,
+   "fn": 3,
+   "fp": 4,
+   "tn": 229,
+   "sub_recall": 0.9828,
+   "bp_recall": 0.8235,
+   "bp_precision": 0.7778,
+   "macro_f1": 0.8925,
+   "skipped": 0.072
+  },
+  {
+   "company": "MU",
+   "n": 250,
+   "bp": 33,
+   "thr": 0.38,
+   "tp": 26,
+   "fn": 7,
+   "fp": 2,
+   "tn": 215,
+   "sub_recall": 0.9908,
+   "bp_recall": 0.7879,
+   "bp_precision": 0.9286,
+   "macro_f1": 0.916,
+   "skipped": 0.112
+  },
+  {
+   "company": "NVDA",
+   "n": 250,
+   "bp": 26,
+   "thr": 0.44,
+   "tp": 18,
+   "fn": 8,
+   "fp": 2,
+   "tn": 222,
+   "sub_recall": 0.9911,
+   "bp_recall": 0.6923,
+   "bp_precision": 0.9,
+   "macro_f1": 0.8803,
+   "skipped": 0.08
+  }
+ ],
+ "corpus": {
+  "share_mean": 0.1073,
+  "share_min": 0.0653,
+  "share_max": 0.1706,
+  "prepared": 0.2115,
+  "qa": 0.0802,
+  "by_role": {
+   "operator": 0.9872,
+   "company": 0.0759,
+   "analyst": 0.0451
+  }
+ },
+ "seconds": 437.9
+}
