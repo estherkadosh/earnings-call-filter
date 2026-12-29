@@ -59,7 +59,7 @@ From `results/results.json` (full run on CI, 2026-12-29). 171 calls, 63,478 sent
 
 | Model | Macro-F1 | Real kept | Boilerplate caught | Notebook, course data |
 |---|---:|---:|---:|---:|
-| Linear SVM (calibrated) | 0.922 | 98.9% | 82.1% | 0.920 |
+| Linear SVM (calibrated) | 0.921 | 98.9% | 82.1% | 0.920 |
 | Logistic regression | 0.916 | 96.9% | 92.9% | 0.884 |
 | Random forest | 0.861 | 99.8% | 60.7% | 0.848 |
 | Gradient boosting | 0.856 | 99.6% | 60.7% | 0.876 |
@@ -67,7 +67,7 @@ From `results/results.json` (full run on CI, 2026-12-29). 171 calls, 63,478 sent
 
 **2. The final filter.** Scaled features plus speaker turn, calibrated linear SVM, threshold 0.51 chosen on
 validation under the 96% floor. On test: 98.9% of real sentences kept (439 of 444), 82.1% of boilerplate caught
-(46 of 56), macro-F1 0.922, bootstrap 95% interval 0.878 to 0.957 (2,000 resamples). It skips 10.2% of the text.
+(46 of 56), macro-F1 0.921, bootstrap 95% interval 0.878 to 0.957 (2,000 resamples). It skips 10.2% of the text.
 
 **3. What carries the result** (each set tuned the same way):
 
@@ -77,7 +77,7 @@ validation under the 96% floor. On test: 98.9% of real sentences kept (439 of 44
 | Regex + speaker turn (31) | 57.1% | 0.851 |
 | MiniLM embeddings (384) | 76.8% | 0.913 |
 | Regex + MiniLM, the notebook's set (409) | 75.0% | 0.906 |
-| Regex + MiniLM + speaker turn (415) | 82.1% | 0.922 |
+| Regex + MiniLM + speaker turn (415) | 82.1% | 0.921 |
 
 The embeddings do most of the work; the regex flags add nothing on top of them. Speaker turn adds four of the 56
 test sentences. The notebook's set scores 0.906, inside the final model's interval, so that gain is a lead, not a
@@ -87,7 +87,7 @@ proof.
 95.6% (CSCO, the only one under the floor) and 100%; boilerplate caught between 56.0% (INTC) and 87.5% (CSCO).
 
 **5. How much of a call is boilerplate.** Over all 63,478 sentences: 10.7% per call on average (6.5% to 17.1%),
-21.2% of the prepared remarks against 8.0% of the questions and answers. 98.7% of the operator's sentences.
+21.1% of the prepared remarks against 8.0% of the questions and answers. 98.7% of the operator's sentences.
 
 ## Limits
 
