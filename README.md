@@ -27,7 +27,7 @@ notebook did not run.
 | Step | As in the notebook | Here |
 |---|---|---|
 | Sentences | Paragraphs, duplicates removed, NLTK sentence split, 40 characters or more | Same. The call header, speaker lines and legal footer are removed first; speaker and section are kept for each sentence |
-| Gold labels | 2,500 sentences, the same count per company, seed 42. Rubric and committee: gpt-4o-mini at temperature 0 and 0.3, gpt-4o only when they disagree, majority vote | Same rubric, word for word, and the same models |
+| Gold labels | 2,500 sentences, the same count per company, seed 42. Rubric and committee: gpt-4o-mini at temperature 0 and 0.3, gpt-4o only when they disagree, majority vote | Same rubric, word for word. The saved labels in `data/labels.csv` were made by gpt-4o-mini (judges 1 and 2) and gpt-4o (the tie) |
 | Features | 19 regex flags, 6 length and digit features, all-MiniLM-L6-v2 embeddings (384) | Same. Embeddings through ONNX Runtime, checked against the original model (cosine 1.000) |
 | Models | Logistic regression, linear SVM (calibrated), random forest, gradient boosting, naive Bayes; split 60/20/20 | Same settings |
 | Threshold | Swept on validation, 0.05 to 0.94: best macro-F1 with substantive recall ≥ 0.96 | Same |
@@ -43,12 +43,15 @@ pip install -r requirements.txt
 python -c "import nltk; nltk.download('punkt_tab')"
 python -m callfilter            # downloads the transcripts and MiniLM, writes results/*.json
 python -m callfilter --quick    # regex and speaker features only, no model download, writes results-quick/
-python -m callfilter label      # remakes the labels: needs OPENAI_API_KEY, about 0.10 USD
+python -m callfilter label      # remakes the labels: needs OPENAI_API_KEY; JUDGE_MODEL and TIE_MODEL pick the models
 pytest -q
 ```
 
 The full run takes a few minutes on a laptop CPU. The labels in `data/labels.csv` cost 0.10 USD
-(`data/labels_cost.json`).
+(`data/labels_cost.json`). OpenAI switches gpt-4o-mini and gpt-4o off on 14 January 2027, so a new labelling run
+defaults to gpt-6-luna for judges 1 and 2 and gpt-6.2-sol for the tie. gpt-6 models take only their default
+temperature, so the two small judges then differ by sampling, not by temperature. Every result here uses the saved
+labels.
 
 ## Results
 

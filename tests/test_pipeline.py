@@ -110,6 +110,15 @@ def test_vote_and_sample():
     assert s["ticker"].value_counts().to_dict() == {"A": 10, "B": 5}
 
 
+def test_judges_are_a_setting():
+    assert gold.options("gpt-4o-mini", 0.3) == {"temperature": 0.3, "max_tokens": 5}
+    assert gold.options("gpt-6-luna", 0.3) == {"max_completion_tokens": 300, "reasoning_effort": "none"}
+    assert gold.options("gpt-6.2-sol", 0.0)["reasoning_effort"] == "low"
+    assert all(m in gold.PRICES for m, _ in gold.JUDGES + gold.SAVED_JUDGES)
+    saved = json.loads(gold.COST.read_text(encoding="utf-8"))["tokens"]
+    assert set(saved) == {m for m, _ in gold.SAVED_JUDGES}  # the models that made the saved labels
+
+
 def test_scores_match_sklearn():
     rng = np.random.default_rng(0)
     y = np.where(rng.random(300) < 0.2, models.BP, models.SUB)
