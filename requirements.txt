@@ -3,5 +3,5 @@ pandas>=2.1
 scikit-learn>=1.4
 nltk>=3.8
 onnxruntime>=1.17
-tokenizers>=0.15
+tokenizers>=0.15,<1.0  # 1.0 renamed the truncation calls
 openai>=1.30
